@@ -1,0 +1,12 @@
+/target/ 
+*.class 
+*.log 
+*.jar 
+*.war 
+.idea/ 
+*.iml 
+.vscode/ 
+application.properties 
+.env 
+Thumbs.db 
+.DS_Store 
